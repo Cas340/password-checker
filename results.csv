@@ -1,0 +1,11 @@
+password,label,entropy_bits,score,compromised,suggestions
+dogface,❌ Compromised,32.9,1,yes,Use 12+ characters.; Add uppercase letters.; Add digits.; Add special characters.
+oooo,❌ Compromised,18.8,0,yes,"Use 12+ characters.; Add uppercase letters.; Add digits.; Add special characters.; Avoid repeated characters (e.g., 'aaa')."
+polly,❌ Compromised,23.5,1,yes,Use 12+ characters.; Add uppercase letters.; Add digits.; Add special characters.
+sundance,❌ Compromised,37.6,2,yes,Use 12+ characters.; Add uppercase letters.; Add digits.; Add special characters.
+cocker,❌ Compromised,28.2,1,yes,Use 12+ characters.; Add uppercase letters.; Add digits.; Add special characters.
+normandy,❌ Compromised,37.6,2,yes,Use 12+ characters.; Add uppercase letters.; Add digits.; Add special characters.
+catter,❌ Compromised,28.2,1,yes,Use 12+ characters.; Add uppercase letters.; Add digits.; Add special characters.
+ambers,❌ Compromised,28.2,1,yes,Use 12+ characters.; Add uppercase letters.; Add digits.; Add special characters.
+register,❌ Compromised,37.6,2,yes,Use 12+ characters.; Add uppercase letters.; Add digits.; Add special characters.
+81fukkc,❌ Compromised,36.2,2,yes,Use 12+ characters.; Add uppercase letters.; Add special characters.
